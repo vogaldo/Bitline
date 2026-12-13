@@ -1,0 +1,98 @@
+BITLINE   /   1.3.0
+Tema independiente para KNULLI · Español
+TrimUI Brick original · 1024 × 768 · KNULLI Scarab 20260511
+
+Versión estable probada en una TrimUI Brick original. Para otros formatos
+de pantalla se han comprobado las medidas en ordenador. La experiencia
+puede variar según el dispositivo.
+
+Proyecto, descargas y vistas previas en https://github.com/vogaldo/Bitline
+
+INSTALACIÓN Y ACTUALIZACIÓN
+
+1. Si ya usas Bitline, guarda la carpeta anterior en el ordenador, fuera
+   de themes. Conserva también tus iconos personalizados. Para evitar
+   mezclar archivos, instala la carpeta nueva completa.
+2. Descomprime el ZIP y copia únicamente la carpeta Bitline en SHARE/themes/.
+   Si usas el ZIP del código fuente, renombra la carpeta a Bitline.
+   La ruta correcta es SHARE/themes/Bitline/theme.xml. Comprueba que
+   interface.xml esté junto a theme.xml y que no haya dos carpetas Bitline
+   una dentro de otra.
+3. Si usas un lector, expulsa la tarjeta de forma segura e introdúcela en
+   la consola apagada. Si has copiado el tema por red, reinicia
+   EmulationStation cuando termine la copia.
+4. Pulsa START → Ajustes de interfaz de usuario. Selecciona Bitline y vuelve
+   atrás para aplicarlo. Para volver a la versión anterior, elige otro
+   tema, apaga la consola y restaura la copia completa de Bitline.
+
+DOS MODOS EN UN SOLO TEMA
+
+En START → Ajustes de interfaz de usuario → Configuración del tema,
+abre «Lista de juegos», elige un modo y vuelve atrás. La primera vez,
+sin ajustes previos, se usan Classic y la cuadrícula de 4 × 4.
+
+• Bitline Classic muestra once filas. En la vista Detallado, KNULLI
+  utiliza la imagen principal y puede usar la miniatura si el campo
+  de imagen está vacío. La vista Básico solo muestra texto.
+• Bitline Minimal muestra nueve filas a todo el ancho. Oculta las
+  imágenes y los vídeos en la lista, también al filtrar. Al lanzar
+  un juego, la transición del tema muestra el título sobre negro.
+  KNULLI gestiona aparte las opciones del juego, los visores y las
+  miniaturas de partidas guardadas. Ahí aún pueden aparecer imágenes.
+
+Ambos modos conservan el resaltado mostaza y el tamaño de letra de los
+juegos. Deja seleccionado un título largo para leerlo al desplazarse.
+La estrella señala los favoritos en la lista de cada sistema. KNULLI
+puede omitirla en Favoritos y Recientes. Ningún modo borra imágenes,
+vídeos, metadatos, juegos ni partidas.
+
+AJUSTES RECOMENDADOS
+
+• Deja el estilo de visualización en Automático. Si no ves esta opción
+  en Minimal, compruébala en Classic. Si falta una imagen, revisa la
+  vista del sistema y la ruta de la imagen en los metadatos.
+• Usa la escala automática del menú. El zoom manual, en particular
+  al 125 %, puede apretar las teclas o recortar avisos.
+• En «Sistemas en pantalla», elige 4 × 4, 5 × 4, 5 × 5, 3 × 3 o lista
+  de texto. Para leer mejor en pantallas estrechas, prueba 3 × 3.
+• Si solo un sistema tiene otro aspecto, comprueba si su carpeta de
+  ROM contiene un theme.xml propio que tenga prioridad sobre Bitline.
+
+BUSCADOR
+
+Con los controles de serie, en una lista de juegos pulsa Y. Elige letras
+con la cruceta y escribe con A. El texto debe verse en marfil sobre fondo
+oscuro al escribir y al mover el foco al teclado. START o la tecla de
+confirmación aplican el filtro. CANCELAR o B conservan el filtro anterior.
+RESTABLECER o X lo quitan. Las tildes pueden afectar a la búsqueda.
+
+NOVEDADES DESDE 1.2.1
+
+• Correcciones del reloj, la batería, las ayudas y el teclado en otros
+  formatos de pantalla. Ajuste de la barra de desplazamiento de Classic.
+• Si una opción guardada ya no existe, el tema recupera el valor inicial
+  de esa opción. Se mantienen los identificadores de los ajustes válidos.
+• Opciones y rótulos propios en español, con inglés para otros idiomas.
+• Diez colecciones con dibujos nuevos y distinción entre Coleco arcade
+  y ColecoVision. Los 242 sistemas del catálogo revisado tienen icono.
+  Las colecciones sin dibujo específico usan un icono común y su nombre.
+  Para añadir un icono propio, guarda un PNG transparente de 232 × 144
+  en iconos/ con el identificador de tu sistema como nombre.
+
+LOGOTIPO DE ARRANQUE OPCIONAL
+
+La pantalla de la carpeta y la consola forma parte del tema. El primer
+logotipo de encendido se cambia aparte. Extras/bootlogo.bmp es un BMP
+de 1024 × 768 y 24 bits para la Brick original. Consulta Extras/LEEME.txt
+antes de sustituirlo. Para probar el tema puedes dejar tu logo actual.
+
+CRÉDITOS Y LICENCIAS
+
+Bitline Panel adapta Saira ExtraCondensed SemiBold. Se ajustó la anchura
+de las mayúsculas y se cambió el nombre de la fuente. La licencia
+SIL OFL 1.1 de la tipografía está en OFL.txt.
+https://github.com/google/fonts/tree/main/ofl/sairaextracondensed
+Bitline es un tema independiente de vogaldo, creado con ayuda de IA.
+El código XML propio usa la licencia MIT y el arte original, la licencia
+CC BY-NC-SA 4.0. La marca KNULLI y los elementos de terceros conservan
+sus propias condiciones. Consulta LICENSE.md y la carpeta LICENSES/.

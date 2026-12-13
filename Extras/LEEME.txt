@@ -1,0 +1,28 @@
+LOGOTIPO DE ARRANQUE OPCIONAL   ·   TRIMUI BRICK
+
+El archivo Extras/bootlogo.bmp muestra KNULLI sobre negro con una línea
+de cuatro colores. Está preparado para la TrimUI Brick original de
+1024 × 768 píxeles. Es un BMP de 24 bits sin compresión.
+
+Activar Bitline no modifica el logotipo inicial. Si quieres conservar
+el de fábrica, no hace falta hacer nada. La segunda pantalla, con la
+carpeta y la consola, ya está incluida en el tema.
+
+Para usar el logotipo de Bitline
+
+1. Apaga la consola, saca la microSD principal e insértala en el ordenador.
+2. Abre la partición KNULLI y localiza bootlogo.bmp en la raíz.
+   Si el archivo no existe o tu modelo usa otro formato, no lo sustituyas.
+3. Guarda una copia del bootlogo.bmp original en el ordenador.
+4. Copia Extras/bootlogo.bmp a la raíz de la partición KNULLI.
+   Sustituye solo el archivo del mismo nombre. La ruta final debe ser
+   KNULLI/bootlogo.bmp. Conserva el nombre y la orientación del archivo.
+5. Expulsa los volúmenes de la tarjeta, vuelve a insertarla en la
+   consola y enciéndela.
+
+Para restaurar el logotipo anterior, repite el proceso usando la copia
+que guardaste en el ordenador. Cambiar o desinstalar el tema no restaura
+el logotipo de arranque.
+
+Guía de KNULLI
+https://knulli.org/configure/customization/bootlogo/

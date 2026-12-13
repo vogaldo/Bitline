@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <listLabel>Game list</listLabel><listLabel lang="es">Lista de juegos</listLabel>
+  </variables>
+  <subset name="bitline-modo" displayName="${listLabel}">
+    <include name="classic" displayName="Bitline Classic"/>
+    <include name="minimal" displayName="Bitline Minimal"/>
+  </subset>
+  <view name="splash" ifSubset="bitline-modo:minimal">
+    <image name="background">
+      <path>./negro.png</path><visible>false</visible>
+    </image>
+    <text name="label">
+      <pos>0.04296875 0.4166666667</pos><size>0.9140625 0.1666666667</size>
+      <alignment>center</alignment><verticalAlignment>center</verticalAlignment>
+      <color>FFF7E8</color><fontSize>0.047</fontSize><lineSpacing>1.10</lineSpacing>
+    </text>
+  </view>
+</theme>

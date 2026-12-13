@@ -1,0 +1,63 @@
+<p align="center">
+  <img src="preview/Bitline.png" alt="Bitline" width="420">
+</p>
+
+<h3 align="center">A pixel art theme for KNULLI on small handhelds</h3>
+
+<p align="center">
+  <strong><a href="https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.0.zip">Download Bitline 1.3.0</a></strong> ·
+  <a href="../LEEME.txt">Instrucciones en español</a> ·
+  <a href="../README.md">English guide</a>
+</p>
+
+Bitline puts 16 systems on one screen. Each has a pixel art icon and a short label. Ivory outlines stand out against black, and a mustard cursor shows where you are.
+
+<p align="center">
+  <img src="preview/01-Systems-4x4.png" width="700" alt="The default 4 by 4 grid with Game Boy selected">
+</p>
+
+## One theme, two game lists
+
+| Classic | Minimal |
+|:---:|:---:|
+| [![Classic with a gameplay preview](preview/02-Classic.png)](preview/02-Classic.png) | [![Minimal with full-width game titles](preview/03-Minimal.png)](preview/03-Minimal.png) |
+| Eleven rows with a game image in Detailed view. | Nine full-width rows with more room for long titles. |
+
+Both views keep the same text size, highlight and favorite stars. Minimal hides the media in the list and the theme's launch transition while leaving your files on the card. Switch back to Classic to see the artwork again.
+
+The previews simulate the theme at 1024 × 768. **Bitline: The Lost ROM** is a fictional adventure made for these previews. A floppy disk with a red scarf has 120 seconds to recover the last cartridge in KNULLI.
+
+## Installation
+
+Tested on the **original TrimUI Brick** at 1024 × 768. The reference firmware is KNULLI Scarab 20260511. Other screen sizes have been checked through desktop layout tests. Results on other devices may vary.
+
+1. Download the [installable ZIP](https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.0.zip) and unzip it. If updating, back up your previous Bitline folder outside the themes directory.
+2. Copy the complete `Bitline` folder to `SHARE/themes/`. The final path must be `SHARE/themes/Bitline/theme.xml`.
+3. Restart EmulationStation. Press **START**, open **User Interface Settings** and select **Bitline** as your theme.
+4. In **Theme Configuration**, choose **Game list** and **Systems on screen**. Keep the menu scale and gamelist view style on **Automatic**.
+
+| Theme configuration | Game search |
+|:---:|:---:|
+| [![Choose a game list style](preview/04-Theme-Configuration.png)](preview/04-Theme-Configuration.png) | [![Search with the on-screen keyboard](preview/05-Search.png)](preview/05-Search.png) |
+
+Press **Y** to search, enter letters with **A** and confirm with **START**. Use **X** to reset the filter or **B** to cancel. Pause on a long game title to let it scroll.
+
+## Choose a layout
+
+Bitline includes icon mappings for 242 systems in the reviewed KNULLI catalog. Your device lists the systems available in your setup. Choose a grid or a text list. Theme options and collection labels use Spanish when KNULLI is set to Spanish and English otherwise.
+
+| 3 × 3 | 5 × 4 | 5 × 5 |
+|:---:|:---:|:---:|
+| [![Nine large icons](preview/07-Systems-3x3.png)](preview/07-Systems-3x3.png) | [![Twenty systems](preview/08-Systems-5x4.png)](preview/08-Systems-5x4.png) | [![Twenty-five systems](preview/09-Systems-5x5.png)](preview/09-Systems-5x5.png) |
+
+## Startup
+
+The [folder and handheld loading screen](../splash.png) is part of the theme. The optional [boot logo](../Extras/bootlogo.bmp) is a separate 24-bit BMP for the original TrimUI Brick. Back up your existing file and follow the [English](../Extras/README.txt) or [Spanish](../Extras/LEEME.txt) guide if you want to use it.
+
+## Feedback and credits
+
+If something looks wrong, [open an issue](https://github.com/vogaldo/Bitline/issues) with your device, resolution, KNULLI version, language, layout and menu scale. A screenshot helps. Please leave out private information and game files.
+
+An independent community theme by [vogaldo](https://github.com/vogaldo), developed with AI assistance. Bitline Panel is adapted from [Saira ExtraCondensed SemiBold](https://github.com/google/fonts/tree/main/ofl/sairaextracondensed).
+
+The original XML is licensed under MIT, the original artwork under CC BY-NC-SA 4.0, and the font under SIL OFL 1.1. KNULLI branding and third-party marks retain their own terms. See [licenses and attribution](../LICENSE.md).

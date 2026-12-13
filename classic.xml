@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme defaultView="detailed" defaultTransition="instant">
+  <formatVersion>7</formatVersion>
+  <view name="system, basic, detailed">
+    <image name="fondoBitline" extra="true">
+      <path>./negro.png</path><pos>0 0</pos><size>1 1</size>
+      <linearSmooth>false</linearSmooth><zIndex>1</zIndex>
+    </image>
+    <image name="marcaBitline" extra="true">
+      <path>./marca.png</path><pos>0.03515625 0.0625</pos><origin>0 0.5</origin>
+      <maxSize>0.1435546875 0.04166666667</maxSize><linearSmooth>false</linearSmooth><zIndex>5</zIndex>
+    </image>
+    <helpsystem name="help">
+      <pos>0.03515625 0.95833333333</pos>
+      <pos if="global.clock == 0">0.012 0.95833333333</pos><origin>0 0.5</origin>
+      <textColor>FFF7E8</textColor><iconColor>D6AD42</iconColor><fontSize>0.038</fontSize>
+    </helpsystem>
+  </view>
+
+  <view name="basic, detailed">
+    <text name="logoText">
+      <pos>0.546875 0.0625</pos><origin>0.5 0.5</origin><size>0.3984375 0.078125</size><fontSize>0.043</fontSize><autoScroll>horizontal</autoScroll>
+      <multiLine>false</multiLine><alignment>center</alignment><color>D6AD42</color>
+      <forceUppercase>false</forceUppercase><zIndex>12</zIndex>
+    </text>
+  </view>
+  <view name="basic">
+    <textlist name="gamelist">
+      <pos>0.035 0.132</pos><size>0.93 0.78955078125</size><lines>11</lines>
+      <fontSize>0.047</fontSize><alignment>left</alignment><horizontalMargin>0.018</horizontalMargin>
+      <lineSpacing>1.22</lineSpacing><forceUppercase>false</forceUppercase>
+      <primaryColor>FFF7E8</primaryColor><secondaryColor>93A078</secondaryColor>
+      <selectorColor>D6AD42</selectorColor><selectorColorEnd>D6AD42</selectorColorEnd>
+      <selectedColor>070707</selectedColor><scrollbarSize>0.003</scrollbarSize>
+      <scrollbarColor>93A078</scrollbarColor><zIndex>20</zIndex>
+    </textlist>
+  </view>
+  <view name="detailed">
+    <textlist name="gamelist">
+      <pos>0.03515625 0.132</pos><size>0.51953125 0.78955078125</size><lines>11</lines>
+      <fontSize>0.047</fontSize><alignment>left</alignment><horizontalMargin>0.018</horizontalMargin>
+      <lineSpacing>1.22</lineSpacing><forceUppercase>false</forceUppercase>
+      <primaryColor>FFF7E8</primaryColor><secondaryColor>93A078</secondaryColor>
+      <selectorColor>D6AD42</selectorColor><selectorColorEnd>D6AD42</selectorColorEnd>
+      <selectedColor>070707</selectedColor><scrollbarSize>0.003</scrollbarSize>
+      <scrollbarColor>93A078</scrollbarColor><zIndex>20</zIndex>
+    </textlist>
+    <text name="md_name, md_description, md_lbl_rating, md_lbl_releasedate, md_lbl_developer, md_lbl_publisher, md_lbl_genre, md_lbl_players, md_lbl_lastplayed, md_lbl_playcount, md_lbl_gametime, md_developer, md_publisher, md_genre, md_players, md_playcount, md_gametime">
+      <visible>false</visible><pos>-2 -2</pos>
+    </text>
+    <!-- KNULLI resuelve la imagen principal y, si falta, la miniatura. -->
+    <image name="md_image">
+      <visible>true</visible><origin>0.5 0.5</origin>
+      <pos>0.775390625 0.526</pos><maxSize>0.37890625 0.75</maxSize>
+      <linearSmooth>false</linearSmooth><zIndex>30</zIndex>
+    </image>
+    <image name="md_marquee, md_thumbnail, md_fanart"><visible>false</visible><pos>-2 -2</pos></image>
+    <rating name="md_rating"><visible>false</visible><pos>-2 -2</pos></rating>
+    <datetime name="md_releasedate, md_lastplayed"><visible>false</visible><pos>-2 -2</pos></datetime>
+  </view>
+</theme>

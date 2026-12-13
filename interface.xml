@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <!-- Resolve settings after registering the defaults. Obsolete values fall back to Classic and 4x4. -->
+  <variables>
+    <variant>classic.xml</variant>
+    <variant ifSubset="bitline-modo:minimal">minimal.xml</variant>
+    <gridEnabled>true</gridEnabled>
+    <gridEnabled ifSubset="bitline-layout:lista">false</gridEnabled>
+    <shortSide>min(${screen.width}, ${screen.height})</shortSide>
+    <midScreen>shortSide &gt; 480 &amp;&amp; shortSide &lt; 720</midScreen>
+    <menuBody>0.042</menuBody>
+    <menuBody if="screen.width &lt; screen.height * 1.32">0.038</menuBody>
+    <menuBody if="screen.width &lt; screen.height * 1.18">0.0315</menuBody>
+    <menuBody if="midScreen">0.031</menuBody>
+    <menuBody if="midScreen &amp;&amp; screen.width &gt;= screen.height * 1.46">0.036</menuBody>
+    <menuBody if="midScreen &amp;&amp; screen.width &gt;= screen.height * 1.65">0.042</menuBody>
+    <menuBody if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.0245</menuBody>
+    <menuBody if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.0305</menuBody>
+    <menuBody if="shortSide &lt; 320 &amp;&amp; screen.width &gt;= screen.height * 1.18">0.036</menuBody>
+    <menuTitle>0.0575</menuTitle>
+    <menuTitle if="screen.width &lt; screen.height * 1.18">0.053</menuTitle>
+    <menuTitle if="midScreen">0.05</menuTitle>
+    <menuTitle if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.044</menuTitle>
+    <menuTitle if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.047</menuTitle>
+    <menuSmall>0.0355</menuSmall>
+    <menuSmall if="screen.width &lt; screen.height * 1.18">0.029</menuSmall>
+    <menuSmall if="midScreen">0.028</menuSmall>
+    <menuSmall if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.024</menuSmall>
+    <menuSmall if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.028</menuSmall>
+    <menuHint>0.034</menuHint>
+    <menuHint if="screen.width &lt; screen.height * 1.18">0.027</menuHint>
+    <menuHint if="midScreen">0.027</menuHint>
+    <menuHint if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.023</menuHint>
+    <menuHint if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.027</menuHint>
+  </variables>
+  <include>./${variant}</include>
+
+  <view name="screen">
+    <controllerActivity name="controllerActivity"><visible>false</visible></controllerActivity>
+    <text name="clock">
+      <pos>0.19921875 0.0625</pos><origin>0 0.5</origin><size>0.140625 0.0729166667</size>
+      <pos if="screen.width &lt; screen.height * 1.14">0.176 0.0625</pos>
+      <size if="screen.width &lt; screen.height * 1.14">0.163 0.0729166667</size>
+      <alignment>left</alignment><verticalAlignment>center</verticalAlignment>
+      <fontSize>0.0445</fontSize><lineSpacing>1</lineSpacing>
+      <multiLine>false</multiLine><color>FFF7E8</color>
+    </text>
+    <batteryIndicator name="batteryIndicator">
+      <pos>0.765625 0.03255208333</pos><size>0.203125 0.05989583333</size>
+      <pos if="screen.width &lt; screen.height * 1.14">0.765625 0.0375</pos>
+      <size if="screen.width &lt; screen.height * 1.14">0.203125 0.05</size>
+      <pos verticalScreen="true">0.765625 0.0425</pos>
+      <size verticalScreen="true">0.203125 0.04</size>
+      <pos if="screen.width &lt; screen.height * 0.66">0.765625 0.0475</pos>
+      <size if="screen.width &lt; screen.height * 0.66">0.203125 0.03</size>
+      <horizontalAlignment>right</horizontalAlignment><itemSpacing>0.005859375</itemSpacing>
+      <color>FFF7E8</color>
+    </batteryIndicator>
+  </view>
+
+  <view name="system" extraTransition="instant">
+    <text name="systemInfo"><visible>false</visible><pos>-2 -2</pos></text>
+    <text name="sistemaActual" extra="true">
+      <text>{system:fullName} + "  ·  " + tostring({system:total}) + ({system:total} == 1 ? " ${oneGame}" : " ${manyGames}")</text>
+      <origin>0.5 0.5</origin><pos>0.546875 0.0625</pos><size>0.3984375 0.078125</size>
+      <alignment>center</alignment><fontSize>0.0405</fontSize><autoScroll>horizontal</autoScroll>
+      <color>D6AD42</color><lineSpacing>1</lineSpacing>
+      <multiLine>false</multiLine><forceUppercase>false</forceUppercase><zIndex>10</zIndex>
+    </text>
+
+    <!-- Native carousel fallback. -->
+    <carousel name="systemcarousel">
+      <type>vertical</type><pos>0.024 0.125</pos><size>0.952 0.79</size>
+      <color>00000000</color><logoSize>0.90 0.065</logoSize><logoScale>1.16</logoScale>
+      <logoAlignment>center</logoAlignment><minLogoOpacity>0.57</minLogoOpacity>
+      <maxLogoCount>11</maxLogoCount><defaultTransition>instant</defaultTransition>
+      <zIndex>20</zIndex>
+    </carousel>
+    <text name="logoText"><fontSize>0.046</fontSize><color>FFF7E8</color><forceUppercase>false</forceUppercase></text>
+
+    <textlist name="textlist" ifSubset="bitline-layout:lista">
+      <pos>0.045 0.13</pos><size>0.91 0.79</size><lines>11</lines>
+      <fontSize>0.048</fontSize><lineSpacing>1.24</lineSpacing><alignment>left</alignment>
+      <horizontalMargin>0.026</horizontalMargin>
+      <primaryColor>FFF7E8</primaryColor><secondaryColor>FFF7E8</secondaryColor>
+      <selectorColor>D6AD42</selectorColor><selectorColorEnd>D6AD42</selectorColorEnd>
+      <selectedColor>080807</selectedColor><forceUppercase>false</forceUppercase>
+      <zIndex>20</zIndex>
+    </textlist>
+    <imagegrid name="imagegrid" if="gridEnabled">
+      <pos>0.0234375 0.125</pos><size>0.953125 0.79166667</size>
+      <autoLayout>4 4</autoLayout>
+      <autoLayout ifSubset="bitline-layout:panorama">5 4</autoLayout>
+      <autoLayout ifSubset="bitline-layout:compacta">5 5</autoLayout>
+      <autoLayout ifSubset="bitline-layout:grande">3 3</autoLayout>
+      <margin>0 0</margin><padding>0 0 0 0</padding>
+      <scrollDirection>vertical</scrollDirection><centerSelection>false</centerSelection>
+      <scrollLoop>false</scrollLoop><scrollbarSize>0</scrollbarSize>
+      <animateSelection>false</animateSelection><autoLayoutSelectedZoom>1</autoLayoutSelectedZoom>
+      <zIndex>20</zIndex>
+      <itemTemplate>
+        <container>
+          <padding>0 0 0 0</padding><scale>1</scale>
+          <!-- Prefer an exact name, then the system theme. Keep custom filenames case-sensitive. -->
+          <image name="maquina" extra="true">
+            <path>firstfile("${themePath}/iconos/en/" + lower({system:name}) + ".png", "${themePath}/iconos/" + {system:name} + ".png", "${themePath}/iconos/" + lower({system:name}) + ".png", "${themePath}/iconos/en/" + lower({system:theme}) + ".png", "${themePath}/iconos/" + {system:theme} + ".png", "${themePath}/iconos/" + lower({system:theme}) + ".png")</path>
+            <path lang="es">firstfile("${themePath}/iconos/" + {system:name} + ".png", "${themePath}/iconos/" + lower({system:name}) + ".png", "${themePath}/iconos/" + {system:theme} + ".png", "${themePath}/iconos/" + lower({system:theme}) + ".png")</path>
+            <pos>0.5 0.5</pos><origin>0.5 0.5</origin><maxSize>0.95082 0.947368</maxSize>
+            <linearSmooth>true</linearSmooth><linearSmooth ifSubset="bitline-layout:normal">false</linearSmooth>
+            <zIndex>3</zIndex>
+          </image>
+          <image name="sinDibujo" extra="true">
+            <visible>!exists("${themePath}/iconos/" + {system:name} + ".png") &amp;&amp; !exists("${themePath}/iconos/" + lower({system:name}) + ".png") &amp;&amp; !exists("${themePath}/iconos/" + {system:theme} + ".png") &amp;&amp; !exists("${themePath}/iconos/" + lower({system:theme}) + ".png")</visible>
+            <path>${themePath}/generico.png</path>
+            <pos>0.5 0.315</pos><origin>0.5 0.5</origin><maxSize>0.46 0.44</maxSize>
+            <linearSmooth>false</linearSmooth><zIndex>4</zIndex>
+          </image>
+          <text name="nombreAlternativo" extra="true">
+            <visible>!exists("${themePath}/iconos/" + {system:name} + ".png") &amp;&amp; !exists("${themePath}/iconos/" + lower({system:name}) + ".png") &amp;&amp; !exists("${themePath}/iconos/" + {system:theme} + ".png") &amp;&amp; !exists("${themePath}/iconos/" + lower({system:theme}) + ".png")</visible>
+            <text>{system:fullName}</text><autoScroll>horizontal</autoScroll><pos>0.5 0.77</pos><origin>0.5 0.5</origin><size>0.935 0.33</size>
+            <alignment>center</alignment><forceUppercase>false</forceUppercase><multiLine>false</multiLine>
+            <fontSize>0.034</fontSize><fontSize ifSubset="bitline-layout:panorama|compacta">0.028</fontSize>
+            <color>FFF7E8</color><lineSpacing>1</lineSpacing><zIndex>5</zIndex>
+          </text>
+          <image name="foco" extra="true">
+            <path>${themePath}/cursor.png</path><pos>0.5 0.5</pos><origin>0.5 0.5</origin>
+            <maxSize>0.95082 0.947368</maxSize><linearSmooth>false</linearSmooth><zIndex>9</zIndex>
+            <opacity>0</opacity>
+            <storyboard event="activate"><animation property="opacity" to="1" duration="1"/></storyboard>
+            <storyboard event="deactivate"><animation property="opacity" to="0" duration="1"/></storyboard>
+          </image>
+        </container>
+      </itemTemplate>
+    </imagegrid>
+  </view>
+
+  <view name="menu">
+    <menuBackground name="menubg"><color>171715</color></menuBackground>
+    <menuText name="menutitle"><color>D6AD42</color><fontSize>${menuTitle}</fontSize></menuText>
+    <!-- El foco alterna entre el campo y las teclas. Ambas texturas son oscuras. -->
+    <menuTextEdit name="menutextedit">
+      <active>./campo-activo.png</active>
+      <inactive>./campo.png</inactive>
+    </menuTextEdit>
+    <menuText name="menutext">
+      <fontPath>./BitlinePanel.ttf</fontPath>
+      <fontSize>${menuBody}</fontSize><color>FFF7E8</color><separatorColor>383733</separatorColor>
+      <selectedColor>080806</selectedColor><selectorColor>D6AD42</selectorColor><selectorColorEnd>D6AD42</selectorColorEnd>
+    </menuText>
+    <menuTextSmall name="menutextsmall"><color>E0D7C6</color><fontSize>${menuSmall}</fontSize></menuTextSmall>
+    <menuText name="menufooter"><color>FFF7E8</color><fontSize>${menuHint}</fontSize></menuText>
+  </view>
+</theme>

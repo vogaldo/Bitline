@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="splash">
+    <splash name="splash">
+      <backgroundColor>000000FF</backgroundColor>
+    </splash>
+    <image name="background">
+      <path>./splash.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.5 0.5</pos>
+      <maxSize>1 1</maxSize>
+      <linearSmooth>false</linearSmooth>
+    </image>
+    <image name="progressbar">
+      <visible>false</visible>
+      <pos>-2 -2</pos>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+    </image>
+    <image name="progressbar:active">
+      <visible>false</visible>
+      <pos>-2 -2</pos>
+      <color>00000000</color>
+      <colorEnd>00000000</colorEnd>
+    </image>
+    <text name="label">
+      <visible>false</visible>
+      <pos>-2 -2</pos>
+      <color>00000000</color>
+    </text>
+  </view>
+</theme>

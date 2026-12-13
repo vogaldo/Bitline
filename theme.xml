@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme defaultTransition="instant">
+  <formatVersion>7</formatVersion>
+  <variables>
+    <listLabel>Game list</listLabel><listLabel lang="es">Lista de juegos</listLabel>
+    <systemsLabel>Systems on screen</systemsLabel><systemsLabel lang="es">Sistemas en pantalla</systemsLabel>
+    <textOption>Text list</textOption><textOption lang="es">Lista de texto</textOption>
+    <oneGame>game</oneGame><oneGame lang="es">juego</oneGame>
+    <manyGames>games</manyGames><manyGames lang="es">juegos</manyGames>
+  </variables>
+  <subset name="bitline-modo" displayName="${listLabel}">
+    <include name="classic" displayName="Bitline Classic"/>
+    <include name="minimal" displayName="Bitline Minimal"/>
+  </subset>
+  <subset name="bitline-layout" displayName="${systemsLabel}">
+    <include name="normal" displayName="16  ·  4 × 4"/>
+    <include name="panorama" displayName="20  ·  5 × 4"/>
+    <include name="compacta" displayName="25  ·  5 × 5"/>
+    <include name="grande" displayName="9  ·  3 × 3"/>
+    <include name="lista" displayName="${textOption}"/>
+  </subset>
+  <include>./interface.xml</include>
+</theme>
