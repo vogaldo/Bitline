@@ -1,12 +1,24 @@
 # Bitline
 
-**1.3.0 · A pixel art theme for KNULLI on small screens**
+**1.3.1 · A pixel art theme for KNULLI on small screens**
 
 Ivory outlines, black backgrounds and a mustard selection bar. The default 4 × 4 grid shows 16 systems at once. [Instrucciones en español](LEEME.txt).
 
-Bitline 1.3.0 has been tested on the original TrimUI Brick at 1024 × 768. KNULLI Scarab 20260511 is the reference firmware. Other resolutions have been checked through desktop layout tests. Results on other devices may vary.
+The reference device is the original TrimUI Brick at 1024 × 768 running KNULLI Scarab 20260511. Version 1.3.0 was tested on the handheld. The new menu typography has been checked on a computer.
 
-[Project and previews](https://github.com/vogaldo/Bitline) · [Download Bitline 1.3.0](https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.0.zip)
+[Project and previews](https://github.com/vogaldo/Bitline) · [Download Bitline 1.3.1](https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.1.zip)
+
+## Menu changes in 1.3.1
+
+At 1024 × 768, menu titles and options now use Rubik, a wider font included in KNULLI. Other resolutions keep the previous fonts. Classic, Minimal and the system layouts are unchanged.
+
+For more room on long labels, **enable full-screen menus in KNULLI**. Installing Bitline leaves the system setting untouched.
+
+1. Press **START** and open **System Settings → Frontend Developer Options**.
+2. Under **Display Settings**, set **Full Screen Menus** to **YES** and leave **Menu Font Scale** on **AUTO**.
+3. Restart the handheld and press **START** to check the menu.
+
+KNULLI applies this setting to every theme. Choose **AUTO** again to restore the default window size.
 
 ## Install or update
 
@@ -33,7 +45,7 @@ Pause on a long title to read it as it scrolls. A star identifies favourites in 
 - If artwork is missing in Classic, check the system's view setting and the image path. If only one system looks different, look for a local `theme.xml` in its ROM folder.
 - For a custom system, place a transparent 232 × 144 PNG named after the system identifier in `iconos/`. Keep a backup for future updates.
 
-## Changes since 1.2.1
+## Earlier changes in 1.3.0
 
 - Adjusted the clock, status icons, footer and keyboard for other screen shapes. Corrected the Classic scrollbar position in long lists.
 - Unknown saved options fall back to Classic or the 4 × 4 grid independently. Existing valid setting keys are unchanged.

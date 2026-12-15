@@ -18,11 +18,14 @@
     <menuBody if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.0245</menuBody>
     <menuBody if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.0305</menuBody>
     <menuBody if="shortSide &lt; 320 &amp;&amp; screen.width &gt;= screen.height * 1.18">0.036</menuBody>
+    <!-- Original Brick, 1024 x 768. KNULLI sets the window size independently. -->
+    <menuBody if="screen.width == 1024 &amp;&amp; screen.height == 768">0.0445</menuBody>
     <menuTitle>0.0575</menuTitle>
     <menuTitle if="screen.width &lt; screen.height * 1.18">0.053</menuTitle>
     <menuTitle if="midScreen">0.05</menuTitle>
     <menuTitle if="midScreen &amp;&amp; screen.width &lt; screen.height * 1.18">0.044</menuTitle>
     <menuTitle if="shortSide &lt;= 480 &amp;&amp; screen.width &lt; screen.height * 1.18">0.047</menuTitle>
+    <menuTitle if="screen.width == 1024 &amp;&amp; screen.height == 768">0.050</menuTitle>
     <menuSmall>0.0355</menuSmall>
     <menuSmall if="screen.width &lt; screen.height * 1.18">0.029</menuSmall>
     <menuSmall if="midScreen">0.028</menuSmall>
@@ -137,7 +140,10 @@
 
   <view name="menu">
     <menuBackground name="menubg"><color>171715</color></menuBackground>
-    <menuText name="menutitle"><color>D6AD42</color><fontSize>${menuTitle}</fontSize></menuText>
+    <menuText name="menutitle">
+      <fontPath if="screen.width == 1024 &amp;&amp; screen.height == 768">:/Rubik-Regular.ttf</fontPath>
+      <color>D6AD42</color><fontSize>${menuTitle}</fontSize>
+    </menuText>
     <!-- El foco alterna entre el campo y las teclas. Ambas texturas son oscuras. -->
     <menuTextEdit name="menutextedit">
       <active>./campo-activo.png</active>
@@ -145,6 +151,7 @@
     </menuTextEdit>
     <menuText name="menutext">
       <fontPath>./BitlinePanel.ttf</fontPath>
+      <fontPath if="screen.width == 1024 &amp;&amp; screen.height == 768">:/Rubik-Regular.ttf</fontPath>
       <fontSize>${menuBody}</fontSize><color>FFF7E8</color><separatorColor>383733</separatorColor>
       <selectedColor>080806</selectedColor><selectorColor>D6AD42</selectorColor><selectorColorEnd>D6AD42</selectorColorEnd>
     </menuText>

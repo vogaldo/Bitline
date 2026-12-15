@@ -5,7 +5,7 @@
 <h3 align="center">A pixel art theme for KNULLI on small handhelds</h3>
 
 <p align="center">
-  <strong><a href="https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.0.zip">Download Bitline 1.3.0</a></strong> ·
+  <strong><a href="https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.1.zip">Download Bitline 1.3.1</a></strong> ·
   <a href="../LEEME.txt">Instrucciones en español</a> ·
   <a href="../README.md">English guide</a>
 </p>
@@ -16,6 +16,20 @@ Bitline puts 16 systems on one screen. Each has a pixel art icon and a short lab
   <img src="preview/01-Systems-4x4.png" width="700" alt="The default 4 by 4 grid with Game Boy selected">
 </p>
 
+## Easier-to-read menus on the TrimUI Brick
+
+Bitline 1.3.1 uses Rubik for menu titles and options at 1024 × 768. KNULLI already includes the font. Your system grid, game lists and artwork stay the same.
+
+[![Simulated comparison of the original windowed menu and the full-screen menu with Rubik on the TrimUI Brick](preview/06-Menu.png)](preview/06-Menu.png)
+
+**Enable full-screen menus in KNULLI** to give long labels more room. Installing a theme leaves your system settings untouched.
+
+1. Press **START** and open **System Settings → Frontend Developer Options**.
+2. Under **Display Settings**, set **Full Screen Menus** to **YES** and leave **Menu Font Scale** on **AUTO**.
+3. Restart the handheld and press **START** to check the menu.
+
+KNULLI applies this setting to every theme. Choose **AUTO** again to restore the default window size.
+
 ## One theme, two game lists
 
 | Classic | Minimal |
@@ -25,13 +39,13 @@ Bitline puts 16 systems on one screen. Each has a pixel art icon and a short lab
 
 Both views keep the same text size, highlight and favorite stars. Minimal hides the media in the list and the theme's launch transition while leaving your files on the card. Switch back to Classic to see the artwork again.
 
-The previews simulate the theme at 1024 × 768. **Bitline: The Lost ROM** is a fictional adventure made for these previews. A floppy disk with a red scarf has 120 seconds to recover the last cartridge in KNULLI.
+**Bitline: The Lost ROM** is a fictional adventure made for these previews. A floppy disk with a red scarf has 120 seconds to recover the last cartridge in KNULLI.
 
 ## Installation
 
-Tested on the **original TrimUI Brick** at 1024 × 768. The reference firmware is KNULLI Scarab 20260511. Other screen sizes have been checked through desktop layout tests. Results on other devices may vary.
+The reference device is the **original TrimUI Brick** running KNULLI Scarab 20260511. Version 1.3.0 was tested on the handheld. The new menu typography has been checked on a computer. The previews are simulations.
 
-1. Download the [installable ZIP](https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.0.zip) and unzip it. If updating, back up your previous Bitline folder outside the themes directory.
+1. Download the [installable ZIP](https://github.com/vogaldo/Bitline/raw/refs/heads/main/.github/downloads/Bitline-1.3.1.zip) and unzip it. If updating, back up your previous Bitline folder outside the themes directory.
 2. Copy the complete `Bitline` folder to `SHARE/themes/`. The final path must be `SHARE/themes/Bitline/theme.xml`.
 3. Restart EmulationStation. Press **START**, open **User Interface Settings** and select **Bitline** as your theme.
 4. In **Theme Configuration**, choose **Game list** and **Systems on screen**. Keep the menu scale and gamelist view style on **Automatic**.
@@ -40,7 +54,7 @@ Tested on the **original TrimUI Brick** at 1024 × 768. The reference firmware i
 |:---:|:---:|
 | [![Choose a game list style](preview/04-Theme-Configuration.png)](preview/04-Theme-Configuration.png) | [![Search with the on-screen keyboard](preview/05-Search.png)](preview/05-Search.png) |
 
-Press **Y** to search, enter letters with **A** and confirm with **START**. Use **X** to reset the filter or **B** to cancel. Pause on a long game title to let it scroll.
+These two previews show the 1.3.0 controls. Press **Y** to search, enter letters with **A** and confirm with **START**. Use **X** to reset the filter or **B** to cancel. Pause on a long game title to let it scroll.
 
 ## Choose a layout
 
